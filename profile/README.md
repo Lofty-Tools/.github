@@ -12,6 +12,8 @@ Realloft Audio Engine is a browser-hosted node editor backed by a reusable .NET 
 
 ![Realloft Audio Engine preset graph](https://raw.githubusercontent.com/Lofty-Tools/Lofty.Audio.Web/main/docs/screenshots/realloft-audio-engine-preset.png)
 
+[Read the technical case study](https://github.com/Lofty-Tools/Lofty.Audio.Web/blob/main/docs/portfolio-case-study.md)
+
 | Repository | Description |
 | --- | --- |
 | [Lofty.Audio](https://github.com/Lofty-Tools/Lofty.Audio) | Reusable .NET audio graph, DSP, rendering, playback, sampling, and monitoring library. |
